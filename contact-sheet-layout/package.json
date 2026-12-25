@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-contact-sheet-layout",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Build an exact grid of contact-print slots.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "contact-sheet-layout"
+  },
+  "exports": {
+    ".": "./contact-sheet-layout.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "contact-sheet-layout.js",
+    "contact-sheet-layout.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
