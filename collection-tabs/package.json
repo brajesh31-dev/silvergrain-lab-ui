@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-collection-tabs",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Choose among real nature, city and still-life collection panels.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "collection-tabs"
+  },
+  "exports": {
+    ".": "./collection-tabs.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "collection-tabs.js",
+    "collection-tabs.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
