@@ -16,3 +16,9 @@ The collection combines original photographic props, derived preview transformat
 | Light Table Zoom | Fern contact print with optical loupe and zoom ring | Magnification and pan are real image transforms; physical scale and ring follow the zoom. |
 | Film Frame Stepper | Bridge photo, transport sprocket and perforated film frame | A metallic winding sprocket rotates relative to a true frame number. |
 | Film Strip Navigator | Three individually original perforated contact prints | The film advances as the selected original frame moves to the light-table center. |
+| Film Speed Selector | Film cartridge, authentic curled film and silver dial | Selection rotates the dial and updates the stock label. |
+| Exposure Time Converter | Cyclist photograph, camera diaphragm and mechanical lever | Lever responds to timing; original shutter art animates for selected delay. |
+| Exposure Triangle | Mountaineer print, mechanical aperture and vintage exposure meter | Print tone, ring and meter needle reflect computed exposure values. |
+| Development Timer | Mechanical timer, developing tank and red safelight | Remaining time animates the progress ring and safelight while the timing state is real. |
+| Print Timing Interval | Timing ruler, graphite marker and stairwell print | Two marker layers track independent constrained values. |
+| Processing Queue | Three original developer, stop and fixer trays | Physical tray sequence changes with the actual task order. |
