@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-film-strip-navigator",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Navigate and select a real frame using thumbnail radios or a film advance gesture.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "film-strip-navigator"
+  },
+  "exports": {
+    ".": "./film-strip-navigator.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "film-strip-navigator.js",
+    "film-strip-navigator.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
