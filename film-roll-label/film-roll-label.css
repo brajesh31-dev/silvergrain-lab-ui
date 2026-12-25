@@ -2,3 +2,5 @@
 
 button[aria-pressed=true]:hover:not(:disabled){background:#51463e;color:white}
 .labeler{width:min(100%,292px);aspect-ratio:1.12;position:relative}.labeler .can{position:absolute;left:0;top:4%;width:91%;height:84%;object-fit:contain;filter:drop-shadow(0 5px 6px #362c2045)}.labeler .label{position:absolute;left:19%;top:28%;width:48%;height:34%;display:grid;place-items:center;transform:rotate(-2deg)}.label img{width:100%;height:100%;object-fit:fill}.label span{position:absolute;font:700 clamp(10px,1.4vw,16px)/1.15 monospace;color:#28211a;text-align:center;overflow-wrap:anywhere;width:90%}.labeler .tool{position:absolute;right:0;bottom:0;width:40%;height:46%;object-fit:contain;filter:drop-shadow(0 3px 5px #30251d60)}.roll input{width:100%}.roll output{font:600 21px monospace;overflow-wrap:anywhere}
+/* Constrain original art to the authored physical label bounds. */
+.labeler .label{grid-template:minmax(0,1fr)/minmax(0,1fr);isolation:isolate;pointer-events:none}.labeler .label>img{position:absolute;inset:0;width:100%;height:100%;min-width:0;min-height:0;max-width:100%;max-height:100%;object-fit:contain;pointer-events:none}
