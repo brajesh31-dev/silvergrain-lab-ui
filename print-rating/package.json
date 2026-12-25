@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-print-rating",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Rate a print with accessible star controls and clear the rating.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "print-rating"
+  },
+  "exports": {
+    ".": "./print-rating.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "print-rating.js",
+    "print-rating.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
