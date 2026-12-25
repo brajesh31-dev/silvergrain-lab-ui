@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-film-roll-label",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Edit, validate, apply and undo an actual film roll identifier.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "film-roll-label"
+  },
+  "exports": {
+    ".": "./film-roll-label.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "film-roll-label.js",
+    "film-roll-label.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
