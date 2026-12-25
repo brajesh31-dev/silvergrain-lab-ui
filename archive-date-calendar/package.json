@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-archive-date-calendar",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Pick a valid photographic archive date in a true calendar.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "archive-date-calendar"
+  },
+  "exports": {
+    ".": "./archive-date-calendar.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "archive-date-calendar.js",
+    "archive-date-calendar.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
