@@ -1,0 +1,11 @@
+const art=n=>new URL('./art/'+n+'.webp',import.meta.url).href;
+export class SilverPrintRating extends HTMLElement{
+ static formAssociated=true;static observedAttributes=['disabled'];#form;#score=0;
+ constructor(){super();this.#form=this.attachInternals();let s=this.attachShadow({mode:'open'});s.innerHTML=`<link rel="stylesheet" href="${new URL('./print-rating.css',import.meta.url)}"><section class="instrument rating"><div class="rated-print"><div class="photo"><img src="${art('photo')}" alt="Original horse photograph"></div><div class="seal"><img src="${art('seal')}" alt=""><span></span></div></div><div class="data"><p class="eyebrow">ARCHIVE / CURATION RATING</p><h2>Rate this print</h2><fieldset><legend>One to five stars</legend><div class="stars">${[1,2,3,4,5].map(n=>`<label><input type="radio" name="rating" value="${n}" aria-label="${n} star${n===1?'':'s'}"><img src="${art('star')}" alt=""></label>`).join('')}</div></fieldset><output aria-live="polite"></output><button type="button" data-clear>Clear rating</button><small>Native rating radio group with keyboard support; zero means not rated.</small></div></section>`;for(let x of s.querySelectorAll('input'))x.onchange=()=>{if(x.checked){this.value=Number(x.value);this.#emit()}};s.querySelector('button').onclick=()=>{this.value=0;this.#emit()}}
+ connectedCallback(){this.#paint()}attributeChangedCallback(){if(this.shadowRoot)this.#paint()}formDisabledCallback(){this.#paint()}
+ #emit(){this.dispatchEvent(new Event('change',{bubbles:true,composed:true}))}get #disabled(){return this.hasAttribute('disabled')||this.matches(':disabled')}
+ get value(){return this.#score}set value(v){if(Number.isInteger(v)&&v>=0&&v<=5){this.#score=v;this.#paint()}}formResetCallback(){this.value=0}formStateRestoreCallback(v){this.value=Number(v)}
+ #paint(){let s=this.shadowRoot,d=this.#disabled,v=this.value;s.querySelector('output').textContent=v?v+' / 5 stars':'Not rated';s.querySelector('.seal span').textContent=v||'—';for(let x of s.querySelectorAll('input')){let n=Number(x.value);x.checked=n===v;x.disabled=d;x.parentElement.classList.toggle('filled',n<=v)}s.querySelector('button').disabled=d||v===0;this.#form.setFormValue(String(v))}
+
+}
+if(!customElements.get('silver-print-rating'))customElements.define('silver-print-rating',SilverPrintRating);
