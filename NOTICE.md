@@ -1,0 +1,1 @@
+Silvergrain Lab UI contains original generated and hand-integrated photographic illustrations and mechanical artwork, with no third-party photographs, protected characters, music or branding. MIT applies to original code. Images are illustrative local examples, not medical, chemical or optical calibration advice.
