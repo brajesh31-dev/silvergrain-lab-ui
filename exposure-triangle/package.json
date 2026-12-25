@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-exposure-triangle",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Calculate illustrative exposure values from aperture, shutter and ISO.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "exposure-triangle"
+  },
+  "exports": {
+    ".": "./exposure-triangle.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "exposure-triangle.js",
+    "exposure-triangle.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
