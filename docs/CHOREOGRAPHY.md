@@ -28,3 +28,9 @@ The collection combines original photographic props, derived preview transformat
 | Print Orientation | Sea arch print, rotating frame and crank handle | The frame rotates in both directions while the paper recomposes. |
 | Print Margin Range | Foggy alley print, cream mat frame and precision ruler | The paper aperture shrinks or expands independently in both directions. |
 | Tonal Levels | Desert canyon photo, density wedge and metallic thumb | Two markers position thresholds; canvas applies actual pixel remapping. |
+| Midtone Slider | Foggy rowboat print, densitometer and calibration knob | Gamma affects original pixel tone and the transfer curve. |
+| Highlight Shadow Balance | Curtain print, neutral-density filter and optical diffuser | Two filter plates move with values while actual image pixels change. |
+| Print Comparison Slider | Dusk canal photograph, registration frame and comparison handle | Divider reveals both real versions and reverses exactly. |
+| Contact Sheet Layout | Three original silver gelatin contact prints | Actual rows and columns reflow rather than showing an image-only mockup. |
+| Image Crop Coordinate | Stone doorway photograph, crop frame and L-square | Actual crop rectangle stays inside image limits. |
+| Print Quantity Stepper | Cat print, archival paper stack and mechanical print counter | Paper layers and counter respond to quantity. |
