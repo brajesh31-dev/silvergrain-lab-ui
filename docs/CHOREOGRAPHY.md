@@ -34,3 +34,9 @@ The collection combines original photographic props, derived preview transformat
 | Contact Sheet Layout | Three original silver gelatin contact prints | Actual rows and columns reflow rather than showing an image-only mockup. |
 | Image Crop Coordinate | Stone doorway photograph, crop frame and L-square | Actual crop rectangle stays inside image limits. |
 | Print Quantity Stepper | Cat print, archival paper stack and mechanical print counter | Paper layers and counter respond to quantity. |
+| Edition Numbering | Cypress print, mechanical number stamp and archival tag | Edition marking and reserved count update with actual allocation. |
+| Proof Approval | City print, approval stamp and clipboard | An approval imprint appears only when the validated snapshot is approved. |
+| Print Tags | Mountain road print and two archival label forms | Tag count changes with real add/remove state. |
+| Photo Metadata Editor | Clocktower reflection print, blank index card and fountain pen | The archival card reflects only saved fields. |
+| Archive Date Calendar | Snowy forest print, flip calendar and red date stamp | Month navigation and selected archive day update the physical calendar. |
+| Print Rating | Horse print, original brass stamp star, paper seal disk | Filled stars and archival seal update the real rating. |
