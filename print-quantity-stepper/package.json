@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-print-quantity-stepper",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Select a bounded number of physical print copies.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "print-quantity-stepper"
+  },
+  "exports": {
+    ".": "./print-quantity-stepper.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "print-quantity-stepper.js",
+    "print-quantity-stepper.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
