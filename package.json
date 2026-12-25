@@ -22,7 +22,13 @@
     "./exposure-triangle": "./exposure-triangle/exposure-triangle.js",
     "./development-timer": "./development-timer/development-timer.js",
     "./print-timing-interval": "./print-timing-interval/print-timing-interval.js",
-    "./processing-queue": "./processing-queue/processing-queue.js"
+    "./processing-queue": "./processing-queue/processing-queue.js",
+    "./film-roll-label": "./film-roll-label/film-roll-label.js",
+    "./contact-sheet-magnifier": "./contact-sheet-magnifier/contact-sheet-magnifier.js",
+    "./paper-size-selector": "./paper-size-selector/paper-size-selector.js",
+    "./print-orientation": "./print-orientation/print-orientation.js",
+    "./print-margin-range": "./print-margin-range/print-margin-range.js",
+    "./tonal-levels": "./tonal-levels/tonal-levels.js"
   },
   "files": [
     "README.md",
@@ -55,7 +61,13 @@
     "exposure-triangle",
     "development-timer",
     "print-timing-interval",
-    "processing-queue"
+    "processing-queue",
+    "film-roll-label",
+    "contact-sheet-magnifier",
+    "paper-size-selector",
+    "print-orientation",
+    "print-margin-range",
+    "tonal-levels"
   ],
   "scripts": {
     "check": "node tests/check.mjs",
