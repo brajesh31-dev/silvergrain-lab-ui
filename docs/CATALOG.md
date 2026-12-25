@@ -32,5 +32,11 @@
 | Contact Sheet Layout | silver-contact-sheet-layout | Build an exact grid of contact-print slots. |
 | Image Crop Coordinate | silver-image-crop-coordinate | Edit exact normalized crop coordinates within an image. |
 | Print Quantity Stepper | silver-print-quantity-stepper | Select a bounded number of physical print copies. |
+| Edition Numbering | silver-edition-numbering | Reserve unique numbers in a bounded photographic edition. |
+| Proof Approval | silver-proof-approval | Approve or revoke a locally reviewed photographic proof. |
+| Print Tags | silver-print-tags | Add and remove unique normalized tags on a print. |
+| Photo Metadata Editor | silver-photo-metadata-editor | Review and save the title, location and ISO of a photographic print. |
+| Archive Date Calendar | silver-archive-date-calendar | Pick a valid photographic archive date in a true calendar. |
+| Print Rating | silver-print-rating | Rate a print with accessible star controls and clear the rating. |
 
-Current build: 30 of 52 controls.
+Current build: 36 of 52 controls.
