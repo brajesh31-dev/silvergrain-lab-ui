@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-print-margin-range",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Adjust symmetric horizontal and vertical print margins.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "print-margin-range"
+  },
+  "exports": {
+    ".": "./print-margin-range.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "print-margin-range.js",
+    "print-margin-range.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
