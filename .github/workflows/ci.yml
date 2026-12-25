@@ -1,0 +1,20 @@
+name: Component checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: npm install --ignore-scripts
+      - run: npm run check
+      - run: npx playwright install --with-deps --only-shell chromium
+      - run: npm test
+      - run: |
+          node --input-type=module -e "import {readFileSync} from 'node:fs'; import {execFileSync} from 'node:child_process'; const p=JSON.parse(readFileSync('package.json','utf8')); for(const key of Object.keys(p.exports)){const dir=key.slice(2); if(!/^[a-z-]+$/.test(dir))throw Error('Invalid component path'); execFileSync('npm',['pack','./'+dir,'--dry-run'],{stdio:'inherit'});}"
