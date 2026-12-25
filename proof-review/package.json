@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-proof-review",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Edit, review and confirm an exact photographic proof record.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "proof-review"
+  },
+  "exports": {
+    ".": "./proof-review.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "proof-review.js",
+    "proof-review.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
