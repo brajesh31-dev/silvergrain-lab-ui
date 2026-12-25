@@ -28,7 +28,13 @@
     "./paper-size-selector": "./paper-size-selector/paper-size-selector.js",
     "./print-orientation": "./print-orientation/print-orientation.js",
     "./print-margin-range": "./print-margin-range/print-margin-range.js",
-    "./tonal-levels": "./tonal-levels/tonal-levels.js"
+    "./tonal-levels": "./tonal-levels/tonal-levels.js",
+    "./midtone-slider": "./midtone-slider/midtone-slider.js",
+    "./highlight-shadow-balance": "./highlight-shadow-balance/highlight-shadow-balance.js",
+    "./print-comparison-slider": "./print-comparison-slider/print-comparison-slider.js",
+    "./contact-sheet-layout": "./contact-sheet-layout/contact-sheet-layout.js",
+    "./image-crop-coordinate": "./image-crop-coordinate/image-crop-coordinate.js",
+    "./print-quantity-stepper": "./print-quantity-stepper/print-quantity-stepper.js"
   },
   "files": [
     "README.md",
@@ -67,7 +73,13 @@
     "paper-size-selector",
     "print-orientation",
     "print-margin-range",
-    "tonal-levels"
+    "tonal-levels",
+    "midtone-slider",
+    "highlight-shadow-balance",
+    "print-comparison-slider",
+    "contact-sheet-layout",
+    "image-crop-coordinate",
+    "print-quantity-stepper"
   ],
   "scripts": {
     "check": "node tests/check.mjs",
