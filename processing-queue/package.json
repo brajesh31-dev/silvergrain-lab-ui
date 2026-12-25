@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-processing-queue",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Arrange real workflow tasks with drag, keyboard buttons and Undo.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "processing-queue"
+  },
+  "exports": {
+    ".": "./processing-queue.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "processing-queue.js",
+    "processing-queue.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
