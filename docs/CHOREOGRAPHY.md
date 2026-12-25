@@ -13,3 +13,6 @@ The collection combines original photographic props, derived preview transformat
 | Grain Amount | Rainy glass print, grain sample, machined dial | The dial turns and the grain opacity changes; compare restores clean. |
 | Filter Wheel | Railway photo, four-filter wheel, red pointer | The filter wheel rotates to align the selected glass beneath the pointer. |
 | Crop Mask | Cliff print, metal registration frame and index tab | The mask moves over the photograph while its shape changes with the selected ratio. |
+| Light Table Zoom | Fern contact print with optical loupe and zoom ring | Magnification and pan are real image transforms; physical scale and ring follow the zoom. |
+| Film Frame Stepper | Bridge photo, transport sprocket and perforated film frame | A metallic winding sprocket rotates relative to a true frame number. |
+| Film Strip Navigator | Three individually original perforated contact prints | The film advances as the selected original frame moves to the light-table center. |
