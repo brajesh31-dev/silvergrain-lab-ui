@@ -46,3 +46,13 @@ The complete release will publish individual packages and one umbrella package u
 | Archive Search | `npm install @brajesh31-dev/silver-archive-search` |
 | Print Bookmark | `npm install @brajesh31-dev/silver-print-bookmark` |
 | File Import | `npm install @brajesh31-dev/silver-file-import` |
+| Image Attachment Pair | `npm install @brajesh31-dev/silver-image-attachment-pair` |
+| Print Export | `npm install @brajesh31-dev/silver-print-export` |
+| Measurement Unit Preference | `npm install @brajesh31-dev/silver-measurement-unit-preference` |
+| Print Cost Estimator | `npm install @brajesh31-dev/silver-print-cost-estimator` |
+| Paper Inventory Allocation | `npm install @brajesh31-dev/silver-paper-inventory-allocation` |
+| Print Checklist | `npm install @brajesh31-dev/silver-print-checklist` |
+| Proof Review | `npm install @brajesh31-dev/silver-proof-review` |
+| Collection Tabs | `npm install @brajesh31-dev/silver-collection-tabs` |
+| Print Sheet Preview | `npm install @brajesh31-dev/silver-print-sheet-preview` |
+| Final Print Board | `npm install @brajesh31-dev/silver-final-print-board` |
