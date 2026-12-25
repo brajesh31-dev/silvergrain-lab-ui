@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-print-sheet-preview",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Compose a local print-only document with chosen layout.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "print-sheet-preview"
+  },
+  "exports": {
+    ".": "./print-sheet-preview.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "print-sheet-preview.js",
+    "print-sheet-preview.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
