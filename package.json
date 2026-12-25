@@ -46,7 +46,17 @@
     "./print-sort": "./print-sort/print-sort.js",
     "./archive-search": "./archive-search/archive-search.js",
     "./print-bookmark": "./print-bookmark/print-bookmark.js",
-    "./file-import": "./file-import/file-import.js"
+    "./file-import": "./file-import/file-import.js",
+    "./image-attachment-pair": "./image-attachment-pair/image-attachment-pair.js",
+    "./print-export": "./print-export/print-export.js",
+    "./measurement-unit-preference": "./measurement-unit-preference/measurement-unit-preference.js",
+    "./print-cost-estimator": "./print-cost-estimator/print-cost-estimator.js",
+    "./paper-inventory-allocation": "./paper-inventory-allocation/paper-inventory-allocation.js",
+    "./print-checklist": "./print-checklist/print-checklist.js",
+    "./proof-review": "./proof-review/proof-review.js",
+    "./collection-tabs": "./collection-tabs/collection-tabs.js",
+    "./print-sheet-preview": "./print-sheet-preview/print-sheet-preview.js",
+    "./final-print-board": "./final-print-board/final-print-board.js"
   },
   "files": [
     "README.md",
@@ -103,7 +113,17 @@
     "print-sort",
     "archive-search",
     "print-bookmark",
-    "file-import"
+    "file-import",
+    "image-attachment-pair",
+    "print-export",
+    "measurement-unit-preference",
+    "print-cost-estimator",
+    "paper-inventory-allocation",
+    "print-checklist",
+    "proof-review",
+    "collection-tabs",
+    "print-sheet-preview",
+    "final-print-board"
   ],
   "scripts": {
     "check": "node tests/check.mjs",
