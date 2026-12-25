@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-image-attachment-pair",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Attach and swap real local images in two independent slots.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "image-attachment-pair"
+  },
+  "exports": {
+    ".": "./image-attachment-pair.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "image-attachment-pair.js",
+    "image-attachment-pair.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
