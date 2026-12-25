@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-film-speed-selector",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Select the sensitivity metadata for a photographic roll.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "film-speed-selector"
+  },
+  "exports": {
+    ".": "./film-speed-selector.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "film-speed-selector.js",
+    "film-speed-selector.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
