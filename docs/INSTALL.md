@@ -34,3 +34,9 @@ The complete release will publish individual packages and one umbrella package u
 | Contact Sheet Layout | `npm install @brajesh31-dev/silver-contact-sheet-layout` |
 | Image Crop Coordinate | `npm install @brajesh31-dev/silver-image-crop-coordinate` |
 | Print Quantity Stepper | `npm install @brajesh31-dev/silver-print-quantity-stepper` |
+| Edition Numbering | `npm install @brajesh31-dev/silver-edition-numbering` |
+| Proof Approval | `npm install @brajesh31-dev/silver-proof-approval` |
+| Print Tags | `npm install @brajesh31-dev/silver-print-tags` |
+| Photo Metadata Editor | `npm install @brajesh31-dev/silver-photo-metadata-editor` |
+| Archive Date Calendar | `npm install @brajesh31-dev/silver-archive-date-calendar` |
+| Print Rating | `npm install @brajesh31-dev/silver-print-rating` |
