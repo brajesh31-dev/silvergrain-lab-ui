@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-photo-metadata-editor",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Review and save the title, location and ISO of a photographic print.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "photo-metadata-editor"
+  },
+  "exports": {
+    ".": "./photo-metadata-editor.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "photo-metadata-editor.js",
+    "photo-metadata-editor.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
