@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-crop-mask",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Frame a photographic crop with independent horizontal and vertical positioning.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "crop-mask"
+  },
+  "exports": {
+    ".": "./crop-mask.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "crop-mask.js",
+    "crop-mask.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
