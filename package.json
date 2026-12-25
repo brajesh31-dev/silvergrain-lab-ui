@@ -7,7 +7,13 @@
   "exports": {
     "./film-exposure": "./film-exposure/film-exposure.js",
     "./iris-gate": "./iris-gate/iris-gate.js",
-    "./contact-sheet-picker": "./contact-sheet-picker/contact-sheet-picker.js"
+    "./contact-sheet-picker": "./contact-sheet-picker/contact-sheet-picker.js",
+    "./negative-reveal": "./negative-reveal/negative-reveal.js",
+    "./focus-rack": "./focus-rack/focus-rack.js",
+    "./contrast-grade": "./contrast-grade/contrast-grade.js",
+    "./grain-amount": "./grain-amount/grain-amount.js",
+    "./filter-wheel": "./filter-wheel/filter-wheel.js",
+    "./crop-mask": "./crop-mask/crop-mask.js"
   },
   "files": [
     "README.md",
@@ -25,7 +31,13 @@
     "gallery-art",
     "film-exposure",
     "iris-gate",
-    "contact-sheet-picker"
+    "contact-sheet-picker",
+    "negative-reveal",
+    "focus-rack",
+    "contrast-grade",
+    "grain-amount",
+    "filter-wheel",
+    "crop-mask"
   ],
   "scripts": {
     "check": "node tests/check.mjs",
