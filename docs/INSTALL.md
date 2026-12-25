@@ -40,3 +40,9 @@ The complete release will publish individual packages and one umbrella package u
 | Photo Metadata Editor | `npm install @brajesh31-dev/silver-photo-metadata-editor` |
 | Archive Date Calendar | `npm install @brajesh31-dev/silver-archive-date-calendar` |
 | Print Rating | `npm install @brajesh31-dev/silver-print-rating` |
+| Print Annotation | `npm install @brajesh31-dev/silver-print-annotation` |
+| Print Selection Tray | `npm install @brajesh31-dev/silver-print-selection-tray` |
+| Print Sort | `npm install @brajesh31-dev/silver-print-sort` |
+| Archive Search | `npm install @brajesh31-dev/silver-archive-search` |
+| Print Bookmark | `npm install @brajesh31-dev/silver-print-bookmark` |
+| File Import | `npm install @brajesh31-dev/silver-file-import` |
