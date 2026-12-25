@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-exposure-time-converter",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Convert a shutter setting into exact seconds or milliseconds.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "exposure-time-converter"
+  },
+  "exports": {
+    ".": "./exposure-time-converter.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "exposure-time-converter.js",
+    "exposure-time-converter.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
