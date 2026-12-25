@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-grain-amount",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Dial in a tangible photographic grain overlay.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "grain-amount"
+  },
+  "exports": {
+    ".": "./grain-amount.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "grain-amount.js",
+    "grain-amount.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
