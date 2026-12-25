@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-paper-inventory-allocation",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Allocate and consume sheets while conserving actual stock.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "paper-inventory-allocation"
+  },
+  "exports": {
+    ".": "./paper-inventory-allocation.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "paper-inventory-allocation.js",
+    "paper-inventory-allocation.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
