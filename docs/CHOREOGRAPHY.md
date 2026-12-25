@@ -7,3 +7,9 @@ The collection combines original photographic props, derived preview transformat
 | Film Exposure | Frame, original alpine print, knurled silver control | Drag/slider changes brightness (2^EV) and physical dial rotation. Compare returns to original without changing value. |
 | Iris Gate | Lens mount, iris blade ring and mechanical lever | Opening and closing rotates iris, changes pupil diameter, and moves lever. |
 | Contact Sheet Picker | Three independently illustrated contact prints | Selected print lifts and changes frame emphasis; keyboard updates the same selection. |
+| Negative Reveal | Forest photograph, negative frame and silver slider | A draggable divider reveals a local invert transformation; reverse swaps both sides. |
+| Focus Rack | Original stone-arch print, loupe and geared rack handle | Actual blur and rack translation reflect the entered focus amount. |
+| Contrast Grade | Wet street print, silver selector knob and frame | Dial rotates while actual preview contrast changes; neutral reverses. |
+| Grain Amount | Rainy glass print, grain sample, machined dial | The dial turns and the grain opacity changes; compare restores clean. |
+| Filter Wheel | Railway photo, four-filter wheel, red pointer | The filter wheel rotates to align the selected glass beneath the pointer. |
+| Crop Mask | Cliff print, metal registration frame and index tab | The mask moves over the photograph while its shape changes with the selected ratio. |
