@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-film-exposure",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Adjust a real photographic preview with an exposure dial and reversible comparison.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "film-exposure"
+  },
+  "exports": {
+    ".": "./film-exposure.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "film-exposure.js",
+    "film-exposure.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
