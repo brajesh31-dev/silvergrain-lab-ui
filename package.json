@@ -13,7 +13,10 @@
     "./contrast-grade": "./contrast-grade/contrast-grade.js",
     "./grain-amount": "./grain-amount/grain-amount.js",
     "./filter-wheel": "./filter-wheel/filter-wheel.js",
-    "./crop-mask": "./crop-mask/crop-mask.js"
+    "./crop-mask": "./crop-mask/crop-mask.js",
+    "./light-table-zoom": "./light-table-zoom/light-table-zoom.js",
+    "./film-frame-stepper": "./film-frame-stepper/film-frame-stepper.js",
+    "./film-strip-navigator": "./film-strip-navigator/film-strip-navigator.js"
   },
   "files": [
     "README.md",
@@ -37,7 +40,10 @@
     "contrast-grade",
     "grain-amount",
     "filter-wheel",
-    "crop-mask"
+    "crop-mask",
+    "light-table-zoom",
+    "film-frame-stepper",
+    "film-strip-navigator"
   ],
   "scripts": {
     "check": "node tests/check.mjs",
