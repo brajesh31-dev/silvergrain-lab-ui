@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-print-annotation",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Draft, save, discard and undo a local print annotation.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "print-annotation"
+  },
+  "exports": {
+    ".": "./print-annotation.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "print-annotation.js",
+    "print-annotation.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
