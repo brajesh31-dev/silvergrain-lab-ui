@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-development-timer",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Run a local photographic development countdown.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "development-timer"
+  },
+  "exports": {
+    ".": "./development-timer.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "development-timer.js",
+    "development-timer.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
