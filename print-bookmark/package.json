@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-print-bookmark",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Bookmark a photo locally with persistent browser state.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "print-bookmark"
+  },
+  "exports": {
+    ".": "./print-bookmark.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "print-bookmark.js",
+    "print-bookmark.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
