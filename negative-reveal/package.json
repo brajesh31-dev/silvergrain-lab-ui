@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-negative-reveal",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Drag a physical film divider to reveal locally inverted or positive photography.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "negative-reveal"
+  },
+  "exports": {
+    ".": "./negative-reveal.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "negative-reveal.js",
+    "negative-reveal.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
