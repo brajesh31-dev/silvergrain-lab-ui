@@ -46,3 +46,13 @@ The collection combines original photographic props, derived preview transformat
 | Archive Search | Three original mountain, street and boat photographs | Actual photos filter in the archive grid. |
 | Print Bookmark | Original lighthouse print, brass ribbon clip and archive card | The bookmark clip moves onto the selected photograph. |
 | File Import | Wildflower photograph, intake box and registration tab | Actual accepted file replaces the sample; no upload. |
+| Image Attachment Pair | Two original photo prints and comparison hinge | The actual chosen images swap together with their metadata. |
+| Print Export | Forest railway print, archival envelope and mechanical press | Format label updates with output; button downloads exactly the visible data. |
+| Measurement Unit Preference | Reflected bridge print, stainless ruler and analog caliper | The caliper tracks the real canonical measurement. |
+| Print Cost Estimator | Vineyard print, adding machine and blank receipt | Receipt updates with exact total arithmetic. |
+| Paper Inventory Allocation | Archival paper stack, storage drawer and brass allocation tag | Stack movement and colored capacity segments reflect the exact state. |
+| Print Checklist | Library print, clipboard and rubber stamp | Task marks become checks; ready imprint appears after all tasks complete. |
+| Proof Review | Orchard print, proof folio and approval stamp | The folio receives a review mark only after confirmation. |
+| Collection Tabs | Three separately original forest stream, city and vase prints | Selected tab reveals its actual corresponding original print. |
+| Print Sheet Preview | Railway crossing print, blank registration sheet and photo printer | Paper preview changes layout; open button creates an exact print-only page. |
+| Final Print Board | Stormy valley print, archival presentation board and sealing press | A final mark appears only when the actual record is confirmed. |
