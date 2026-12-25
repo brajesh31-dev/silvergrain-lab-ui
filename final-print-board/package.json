@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-final-print-board",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Compose, review, confirm and export a final print record.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "final-print-board"
+  },
+  "exports": {
+    ".": "./final-print-board.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "final-print-board.js",
+    "final-print-board.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
