@@ -1,0 +1,4 @@
+import './film-exposure/film-exposure.js?v=3';
+import './iris-gate/iris-gate.js?v=3';
+import './contact-sheet-picker/contact-sheet-picker.js?v=3';
+const search=document.querySelector('#search'),category=document.querySelector('#category'),cards=[...document.querySelectorAll('.control')],output=document.querySelector('.filter output');function filter(){let q=search.value.trim().toLowerCase(),c=category.value,n=0;for(let card of cards){card.hidden=!(card.querySelector('h2').textContent.toLowerCase().includes(q)&&(c==='All collections'||card.dataset.category===c));if(!card.hidden)n++}output.textContent=n+' shown'}search.addEventListener('input',filter);category.addEventListener('change',filter);document.querySelector('#reset').addEventListener('click',()=>{search.value='';category.selectedIndex=0;filter()});filter();
