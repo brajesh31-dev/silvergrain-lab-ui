@@ -34,7 +34,13 @@
     "./print-comparison-slider": "./print-comparison-slider/print-comparison-slider.js",
     "./contact-sheet-layout": "./contact-sheet-layout/contact-sheet-layout.js",
     "./image-crop-coordinate": "./image-crop-coordinate/image-crop-coordinate.js",
-    "./print-quantity-stepper": "./print-quantity-stepper/print-quantity-stepper.js"
+    "./print-quantity-stepper": "./print-quantity-stepper/print-quantity-stepper.js",
+    "./edition-numbering": "./edition-numbering/edition-numbering.js",
+    "./proof-approval": "./proof-approval/proof-approval.js",
+    "./print-tags": "./print-tags/print-tags.js",
+    "./photo-metadata-editor": "./photo-metadata-editor/photo-metadata-editor.js",
+    "./archive-date-calendar": "./archive-date-calendar/archive-date-calendar.js",
+    "./print-rating": "./print-rating/print-rating.js"
   },
   "files": [
     "README.md",
@@ -79,7 +85,13 @@
     "print-comparison-slider",
     "contact-sheet-layout",
     "image-crop-coordinate",
-    "print-quantity-stepper"
+    "print-quantity-stepper",
+    "edition-numbering",
+    "proof-approval",
+    "print-tags",
+    "photo-metadata-editor",
+    "archive-date-calendar",
+    "print-rating"
   ],
   "scripts": {
     "check": "node tests/check.mjs",
