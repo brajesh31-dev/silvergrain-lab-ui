@@ -44,5 +44,15 @@
 | Archive Search | silver-archive-search | Search real sample photos by title or tags. |
 | Print Bookmark | silver-print-bookmark | Bookmark a photo locally with persistent browser state. |
 | File Import | silver-file-import | Choose or drop a local image and preview the accepted file. |
+| Image Attachment Pair | silver-image-attachment-pair | Attach and swap real local images in two independent slots. |
+| Print Export | silver-print-export | Preview and download an exact sample print record. |
+| Measurement Unit Preference | silver-measurement-unit-preference | Enter a canonical print width and convert display units. |
+| Print Cost Estimator | silver-print-cost-estimator | Calculate a local print estimate from entered costs. |
+| Paper Inventory Allocation | silver-paper-inventory-allocation | Allocate and consume sheets while conserving actual stock. |
+| Print Checklist | silver-print-checklist | Track real print preparation tasks and completion. |
+| Proof Review | silver-proof-review | Edit, review and confirm an exact photographic proof record. |
+| Collection Tabs | silver-collection-tabs | Choose among real nature, city and still-life collection panels. |
+| Print Sheet Preview | silver-print-sheet-preview | Compose a local print-only document with chosen layout. |
+| Final Print Board | silver-final-print-board | Compose, review, confirm and export a final print record. |
 
-Current build: 42 of 52 controls.
+Current build: 52 of 52 controls.
