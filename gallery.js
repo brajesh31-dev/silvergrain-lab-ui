@@ -7,4 +7,7 @@ import './contrast-grade/contrast-grade.js?v=6';
 import './grain-amount/grain-amount.js?v=9';
 import './filter-wheel/filter-wheel.js?v=9';
 import './crop-mask/crop-mask.js?v=9';
+import './light-table-zoom/light-table-zoom.js?v=12';
+import './film-frame-stepper/film-frame-stepper.js?v=12';
+import './film-strip-navigator/film-strip-navigator.js?v=12';
 const search=document.querySelector('#search'),category=document.querySelector('#category'),cards=[...document.querySelectorAll('.control')],output=document.querySelector('.filter output');function filter(){let q=search.value.trim().toLowerCase(),c=category.value,n=0;for(let card of cards){card.hidden=!(card.querySelector('h2').textContent.toLowerCase().includes(q)&&(c==='All collections'||card.dataset.category===c));if(!card.hidden)n++}output.textContent=n+' shown'}search.addEventListener('input',filter);category.addEventListener('change',filter);document.querySelector('#reset').addEventListener('click',()=>{search.value='';category.selectedIndex=0;filter()});filter();
