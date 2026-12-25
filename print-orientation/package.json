@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-print-orientation",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Change and reverse the orientation of a photographic print frame.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "print-orientation"
+  },
+  "exports": {
+    ".": "./print-orientation.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "print-orientation.js",
+    "print-orientation.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
