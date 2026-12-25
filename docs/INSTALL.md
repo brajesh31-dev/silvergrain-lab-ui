@@ -22,3 +22,9 @@ The complete release will publish individual packages and one umbrella package u
 | Development Timer | `npm install @brajesh31-dev/silver-development-timer` |
 | Print Timing Interval | `npm install @brajesh31-dev/silver-print-timing-interval` |
 | Processing Queue | `npm install @brajesh31-dev/silver-processing-queue` |
+| Film Roll Label | `npm install @brajesh31-dev/silver-film-roll-label` |
+| Contact Sheet Magnifier | `npm install @brajesh31-dev/silver-contact-sheet-magnifier` |
+| Paper Size Selector | `npm install @brajesh31-dev/silver-paper-size-selector` |
+| Print Orientation | `npm install @brajesh31-dev/silver-print-orientation` |
+| Print Margin Range | `npm install @brajesh31-dev/silver-print-margin-range` |
+| Tonal Levels | `npm install @brajesh31-dev/silver-tonal-levels` |
