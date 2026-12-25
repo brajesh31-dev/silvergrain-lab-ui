@@ -40,3 +40,9 @@ The collection combines original photographic props, derived preview transformat
 | Photo Metadata Editor | Clocktower reflection print, blank index card and fountain pen | The archival card reflects only saved fields. |
 | Archive Date Calendar | Snowy forest print, flip calendar and red date stamp | Month navigation and selected archive day update the physical calendar. |
 | Print Rating | Horse print, original brass stamp star, paper seal disk | Filled stars and archival seal update the real rating. |
+| Print Annotation | Snowy park print, archival note sheet and photo editor pencil | Only saved notes are visible on the proof slip. |
+| Print Selection Tray | Original harbor, arcade and beach photograph prints | Selected prints lift out of the tray and listed IDs retain selection order. |
+| Print Sort | Three original canyon, village and mountain ridge prints | Cards reorder in the DOM with restrained FLIP motion. |
+| Archive Search | Three original mountain, street and boat photographs | Actual photos filter in the archive grid. |
+| Print Bookmark | Original lighthouse print, brass ribbon clip and archive card | The bookmark clip moves onto the selected photograph. |
+| File Import | Wildflower photograph, intake box and registration tab | Actual accepted file replaces the sample; no upload. |
