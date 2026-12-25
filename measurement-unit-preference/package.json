@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-measurement-unit-preference",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Enter a canonical print width and convert display units.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "measurement-unit-preference"
+  },
+  "exports": {
+    ".": "./measurement-unit-preference.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "measurement-unit-preference.js",
+    "measurement-unit-preference.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
