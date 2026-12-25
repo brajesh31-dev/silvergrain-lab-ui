@@ -13,3 +13,6 @@ The complete release will publish individual packages and one umbrella package u
 | Grain Amount | `npm install @brajesh31-dev/silver-grain-amount` |
 | Filter Wheel | `npm install @brajesh31-dev/silver-filter-wheel` |
 | Crop Mask | `npm install @brajesh31-dev/silver-crop-mask` |
+| Light Table Zoom | `npm install @brajesh31-dev/silver-light-table-zoom` |
+| Film Frame Stepper | `npm install @brajesh31-dev/silver-film-frame-stepper` |
+| Film Strip Navigator | `npm install @brajesh31-dev/silver-film-strip-navigator` |
