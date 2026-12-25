@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-filter-wheel",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Choose neutral, amber, blue or red photographic filters.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "filter-wheel"
+  },
+  "exports": {
+    ".": "./filter-wheel.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "filter-wheel.js",
+    "filter-wheel.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
