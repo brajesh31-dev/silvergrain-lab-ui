@@ -7,3 +7,9 @@ The complete release will publish individual packages and one umbrella package u
 | Film Exposure | `npm install @brajesh31-dev/silver-film-exposure` |
 | Iris Gate | `npm install @brajesh31-dev/silver-iris-gate` |
 | Contact Sheet Picker | `npm install @brajesh31-dev/silver-contact-sheet-picker` |
+| Negative Reveal | `npm install @brajesh31-dev/silver-negative-reveal` |
+| Focus Rack | `npm install @brajesh31-dev/silver-focus-rack` |
+| Contrast Grade | `npm install @brajesh31-dev/silver-contrast-grade` |
+| Grain Amount | `npm install @brajesh31-dev/silver-grain-amount` |
+| Filter Wheel | `npm install @brajesh31-dev/silver-filter-wheel` |
+| Crop Mask | `npm install @brajesh31-dev/silver-crop-mask` |
