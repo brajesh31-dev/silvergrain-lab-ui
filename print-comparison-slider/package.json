@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-print-comparison-slider",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Compare the same local photograph and a warm-toned proof.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "print-comparison-slider"
+  },
+  "exports": {
+    ".": "./print-comparison-slider.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "print-comparison-slider.js",
+    "print-comparison-slider.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
