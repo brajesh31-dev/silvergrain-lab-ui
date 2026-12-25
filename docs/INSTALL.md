@@ -16,3 +16,9 @@ The complete release will publish individual packages and one umbrella package u
 | Light Table Zoom | `npm install @brajesh31-dev/silver-light-table-zoom` |
 | Film Frame Stepper | `npm install @brajesh31-dev/silver-film-frame-stepper` |
 | Film Strip Navigator | `npm install @brajesh31-dev/silver-film-strip-navigator` |
+| Film Speed Selector | `npm install @brajesh31-dev/silver-film-speed-selector` |
+| Exposure Time Converter | `npm install @brajesh31-dev/silver-exposure-time-converter` |
+| Exposure Triangle | `npm install @brajesh31-dev/silver-exposure-triangle` |
+| Development Timer | `npm install @brajesh31-dev/silver-development-timer` |
+| Print Timing Interval | `npm install @brajesh31-dev/silver-print-timing-interval` |
+| Processing Queue | `npm install @brajesh31-dev/silver-processing-queue` |
