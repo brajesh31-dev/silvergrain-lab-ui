@@ -1,0 +1,43 @@
+{
+  "name": "@brajesh31-dev/silvergrain-lab-ui",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Original analog photographic darkroom controls",
+  "exports": {
+    "./film-exposure": "./film-exposure/film-exposure.js",
+    "./iris-gate": "./iris-gate/iris-gate.js",
+    "./contact-sheet-picker": "./contact-sheet-picker/contact-sheet-picker.js"
+  },
+  "files": [
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "docs",
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    "CODE_OF_CONDUCT.md",
+    "llms.txt",
+    "gallery-art",
+    "film-exposure",
+    "iris-gate",
+    "contact-sheet-picker"
+  ],
+  "scripts": {
+    "check": "node tests/check.mjs",
+    "test": "node tests/browser.mjs",
+    "pack:release": "node scripts/pack-release.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git"
+  }
+}
