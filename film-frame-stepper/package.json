@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-film-frame-stepper",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Choose a bounded exposure frame on a 36-frame film roll.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "film-frame-stepper"
+  },
+  "exports": {
+    ".": "./film-frame-stepper.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "film-frame-stepper.js",
+    "film-frame-stepper.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
