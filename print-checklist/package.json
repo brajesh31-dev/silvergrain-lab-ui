@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-print-checklist",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Track real print preparation tasks and completion.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "print-checklist"
+  },
+  "exports": {
+    ".": "./print-checklist.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "print-checklist.js",
+    "print-checklist.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
