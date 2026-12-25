@@ -22,3 +22,9 @@ The collection combines original photographic props, derived preview transformat
 | Development Timer | Mechanical timer, developing tank and red safelight | Remaining time animates the progress ring and safelight while the timing state is real. |
 | Print Timing Interval | Timing ruler, graphite marker and stairwell print | Two marker layers track independent constrained values. |
 | Processing Queue | Three original developer, stop and fixer trays | Physical tray sequence changes with the actual task order. |
+| Film Roll Label | Blank film canister, paper label and label embosser | The label updates only when a valid draft is applied. |
+| Contact Sheet Magnifier | Original station-roof print, optical loupe and registration pointer | Magnifier overlays the actual corresponding image crop. |
+| Paper Size Selector | Birch reflection print, archival paper stack and metallic caliper | Print paper scales and changes aspect ratio with the choice. |
+| Print Orientation | Sea arch print, rotating frame and crank handle | The frame rotates in both directions while the paper recomposes. |
+| Print Margin Range | Foggy alley print, cream mat frame and precision ruler | The paper aperture shrinks or expands independently in both directions. |
+| Tonal Levels | Desert canyon photo, density wedge and metallic thumb | Two markers position thresholds; canvas applies actual pixel remapping. |
