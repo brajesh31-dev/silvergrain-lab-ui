@@ -14,5 +14,11 @@
 | Light Table Zoom | silver-light-table-zoom | Inspect a real photographic detail at a chosen zoom and focal point. |
 | Film Frame Stepper | silver-film-frame-stepper | Choose a bounded exposure frame on a 36-frame film roll. |
 | Film Strip Navigator | silver-film-strip-navigator | Navigate and select a real frame using thumbnail radios or a film advance gesture. |
+| Film Speed Selector | silver-film-speed-selector | Select the sensitivity metadata for a photographic roll. |
+| Exposure Time Converter | silver-exposure-time-converter | Convert a shutter setting into exact seconds or milliseconds. |
+| Exposure Triangle | silver-exposure-triangle | Calculate illustrative exposure values from aperture, shutter and ISO. |
+| Development Timer | silver-development-timer | Run a local photographic development countdown. |
+| Print Timing Interval | silver-print-timing-interval | Choose both ends of a bounded print timing interval. |
+| Processing Queue | silver-processing-queue | Arrange real workflow tasks with drag, keyboard buttons and Undo. |
 
-Current build: 12 of 52 controls.
+Current build: 18 of 52 controls.
