@@ -40,7 +40,13 @@
     "./print-tags": "./print-tags/print-tags.js",
     "./photo-metadata-editor": "./photo-metadata-editor/photo-metadata-editor.js",
     "./archive-date-calendar": "./archive-date-calendar/archive-date-calendar.js",
-    "./print-rating": "./print-rating/print-rating.js"
+    "./print-rating": "./print-rating/print-rating.js",
+    "./print-annotation": "./print-annotation/print-annotation.js",
+    "./print-selection-tray": "./print-selection-tray/print-selection-tray.js",
+    "./print-sort": "./print-sort/print-sort.js",
+    "./archive-search": "./archive-search/archive-search.js",
+    "./print-bookmark": "./print-bookmark/print-bookmark.js",
+    "./file-import": "./file-import/file-import.js"
   },
   "files": [
     "README.md",
@@ -91,7 +97,13 @@
     "print-tags",
     "photo-metadata-editor",
     "archive-date-calendar",
-    "print-rating"
+    "print-rating",
+    "print-annotation",
+    "print-selection-tray",
+    "print-sort",
+    "archive-search",
+    "print-bookmark",
+    "file-import"
   ],
   "scripts": {
     "check": "node tests/check.mjs",
