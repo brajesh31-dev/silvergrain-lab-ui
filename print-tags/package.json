@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-print-tags",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Add and remove unique normalized tags on a print.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "print-tags"
+  },
+  "exports": {
+    ".": "./print-tags.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "print-tags.js",
+    "print-tags.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
