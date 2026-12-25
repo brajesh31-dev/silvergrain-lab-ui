@@ -20,5 +20,11 @@
 | Development Timer | silver-development-timer | Run a local photographic development countdown. |
 | Print Timing Interval | silver-print-timing-interval | Choose both ends of a bounded print timing interval. |
 | Processing Queue | silver-processing-queue | Arrange real workflow tasks with drag, keyboard buttons and Undo. |
+| Film Roll Label | silver-film-roll-label | Edit, validate, apply and undo an actual film roll identifier. |
+| Contact Sheet Magnifier | silver-contact-sheet-magnifier | Inspect a selected detail with a movable circular lens. |
+| Paper Size Selector | silver-paper-size-selector | Choose a real photographic paper format and calculate dimensions. |
+| Print Orientation | silver-print-orientation | Change and reverse the orientation of a photographic print frame. |
+| Print Margin Range | silver-print-margin-range | Adjust symmetric horizontal and vertical print margins. |
+| Tonal Levels | silver-tonal-levels | Remap actual local image pixels through black and white points. |
 
-Current build: 18 of 52 controls.
+Current build: 24 of 52 controls.
