@@ -38,5 +38,11 @@
 | Photo Metadata Editor | silver-photo-metadata-editor | Review and save the title, location and ISO of a photographic print. |
 | Archive Date Calendar | silver-archive-date-calendar | Pick a valid photographic archive date in a true calendar. |
 | Print Rating | silver-print-rating | Rate a print with accessible star controls and clear the rating. |
+| Print Annotation | silver-print-annotation | Draft, save, discard and undo a local print annotation. |
+| Print Selection Tray | silver-print-selection-tray | Collect a real ordered selection of photographic contact prints. |
+| Print Sort | silver-print-sort | Sort actual photo cards by title or date. |
+| Archive Search | silver-archive-search | Search real sample photos by title or tags. |
+| Print Bookmark | silver-print-bookmark | Bookmark a photo locally with persistent browser state. |
+| File Import | silver-file-import | Choose or drop a local image and preview the accepted file. |
 
-Current build: 36 of 52 controls.
+Current build: 42 of 52 controls.
