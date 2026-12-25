@@ -11,5 +11,8 @@
 | Grain Amount | silver-grain-amount | Dial in a tangible photographic grain overlay. |
 | Filter Wheel | silver-filter-wheel | Choose neutral, amber, blue or red photographic filters. |
 | Crop Mask | silver-crop-mask | Frame a photographic crop with independent horizontal and vertical positioning. |
+| Light Table Zoom | silver-light-table-zoom | Inspect a real photographic detail at a chosen zoom and focal point. |
+| Film Frame Stepper | silver-film-frame-stepper | Choose a bounded exposure frame on a 36-frame film roll. |
+| Film Strip Navigator | silver-film-strip-navigator | Navigate and select a real frame using thumbnail radios or a film advance gesture. |
 
-Current build: 9 of 52 controls.
+Current build: 12 of 52 controls.
