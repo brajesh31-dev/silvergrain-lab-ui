@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-print-sort",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Sort actual photo cards by title or date.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "print-sort"
+  },
+  "exports": {
+    ".": "./print-sort.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "print-sort.js",
+    "print-sort.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
