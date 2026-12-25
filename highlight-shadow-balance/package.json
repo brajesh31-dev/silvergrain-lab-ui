@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-highlight-shadow-balance",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Adjust dark and bright tonal regions independently.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "highlight-shadow-balance"
+  },
+  "exports": {
+    ".": "./highlight-shadow-balance.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "highlight-shadow-balance.js",
+    "highlight-shadow-balance.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
