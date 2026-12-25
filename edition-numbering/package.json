@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-edition-numbering",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Reserve unique numbers in a bounded photographic edition.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "edition-numbering"
+  },
+  "exports": {
+    ".": "./edition-numbering.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "edition-numbering.js",
+    "edition-numbering.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
