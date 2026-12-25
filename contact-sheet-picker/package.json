@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-contact-sheet-picker",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Select and navigate among three original photographic contact prints.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "contact-sheet-picker"
+  },
+  "exports": {
+    ".": "./contact-sheet-picker.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "contact-sheet-picker.js",
+    "contact-sheet-picker.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
