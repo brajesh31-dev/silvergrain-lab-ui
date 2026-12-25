@@ -1,0 +1,12 @@
+# Silvergrain Lab UI
+
+52 useful browser-native photographic darkroom components. Each component is an independent custom element with JS, CSS, standalone HTML, original WebP artwork and individual package manifest. No external framework, image CDN, third-party music, or external image upload.
+
+Main guides:
+- docs/CATALOG.md — exact roster
+- docs/CHOREOGRAPHY.md — individual mechanism and state
+- docs/ACCESSIBILITY.md — native keyboard and motion policies
+- docs/INSTALL.md — individual and umbrella commands for GitHub Packages
+- docs/RELEASE.md — CI, integrity, and artifact verification
+
+Use the exported module, not a screenshot, to render an interactive control. Do not confuse illustrative photographic operations with calibrated real-world optical or chemical processes.
