@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-midtone-slider",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Adjust a real gamma curve while retaining black and white endpoints.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "midtone-slider"
+  },
+  "exports": {
+    ".": "./midtone-slider.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "midtone-slider.js",
+    "midtone-slider.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
