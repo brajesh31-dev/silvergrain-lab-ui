@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-print-cost-estimator",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Calculate a local print estimate from entered costs.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "print-cost-estimator"
+  },
+  "exports": {
+    ".": "./print-cost-estimator.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "print-cost-estimator.js",
+    "print-cost-estimator.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
