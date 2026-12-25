@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-focus-rack",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Adjust a reversible local defocus preview with a mechanical focus rack.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "focus-rack"
+  },
+  "exports": {
+    ".": "./focus-rack.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "focus-rack.js",
+    "focus-rack.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
