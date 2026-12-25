@@ -26,5 +26,11 @@
 | Print Orientation | silver-print-orientation | Change and reverse the orientation of a photographic print frame. |
 | Print Margin Range | silver-print-margin-range | Adjust symmetric horizontal and vertical print margins. |
 | Tonal Levels | silver-tonal-levels | Remap actual local image pixels through black and white points. |
+| Midtone Slider | silver-midtone-slider | Adjust a real gamma curve while retaining black and white endpoints. |
+| Highlight Shadow Balance | silver-highlight-shadow-balance | Adjust dark and bright tonal regions independently. |
+| Print Comparison Slider | silver-print-comparison-slider | Compare the same local photograph and a warm-toned proof. |
+| Contact Sheet Layout | silver-contact-sheet-layout | Build an exact grid of contact-print slots. |
+| Image Crop Coordinate | silver-image-crop-coordinate | Edit exact normalized crop coordinates within an image. |
+| Print Quantity Stepper | silver-print-quantity-stepper | Select a bounded number of physical print copies. |
 
-Current build: 24 of 52 controls.
+Current build: 30 of 52 controls.
