@@ -28,3 +28,9 @@ The complete release will publish individual packages and one umbrella package u
 | Print Orientation | `npm install @brajesh31-dev/silver-print-orientation` |
 | Print Margin Range | `npm install @brajesh31-dev/silver-print-margin-range` |
 | Tonal Levels | `npm install @brajesh31-dev/silver-tonal-levels` |
+| Midtone Slider | `npm install @brajesh31-dev/silver-midtone-slider` |
+| Highlight Shadow Balance | `npm install @brajesh31-dev/silver-highlight-shadow-balance` |
+| Print Comparison Slider | `npm install @brajesh31-dev/silver-print-comparison-slider` |
+| Contact Sheet Layout | `npm install @brajesh31-dev/silver-contact-sheet-layout` |
+| Image Crop Coordinate | `npm install @brajesh31-dev/silver-image-crop-coordinate` |
+| Print Quantity Stepper | `npm install @brajesh31-dev/silver-print-quantity-stepper` |
