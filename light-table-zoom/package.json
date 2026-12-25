@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/silver-light-table-zoom",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Inspect a real photographic detail at a chosen zoom and focal point.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/silvergrain-lab-ui.git",
+    "directory": "light-table-zoom"
+  },
+  "exports": {
+    ".": "./light-table-zoom.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "light-table-zoom.js",
+    "light-table-zoom.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
