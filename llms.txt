@@ -1,0 +1,2 @@
+# Silvergrain Lab UI
+Original photographic darkroom controls. Each root component folder has independent native form-associated JS, CSS, HTML, WebP assets, package manifest, and docs. Use the public value property and native form semantics. No network upload or third-party runtime dependencies.
